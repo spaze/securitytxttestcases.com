@@ -1,0 +1,4 @@
+root = true
+
+[site/line-violations.securitytxttestcases.com/.well-known/security.txt]
+insert_final_newline = false

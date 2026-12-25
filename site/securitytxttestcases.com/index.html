@@ -20,6 +20,54 @@
 			<a href="https://redirects-to-html.securitytxttestcases.com/.well-known/security.txt">redirects-to-html.securitytxttestcases.com</a>:
 			both <code>/.well-known/security.txt</code> and <code>/security.txt</code> redirect to the HTML page above
 		</li>
+		<li>
+			<a href="https://valid.securitytxttestcases.com/.well-known/security.txt">valid.securitytxttestcases.com</a>:
+			has a <code>security.txt</code> file, it expires in 2099 on purpose
+		</li>
+		<li>
+			<a href="https://redirects-to-valid.securitytxttestcases.com/.well-known/security.txt">redirects-to-valid.securitytxttestcases.com</a>:
+			both <code>/.well-known/security.txt</code> and <code>/security.txt</code> redirect to the file above
+		</li>
+		<li>
+			<a href="https://not-found.securitytxttestcases.com/.well-known/security.txt">not-found.securitytxttestcases.com</a>:
+			answers 404 to everything
+		</li>
+		<li>
+			<a href="https://redirects-to-404.securitytxttestcases.com/.well-known/security.txt">redirects-to-404.securitytxttestcases.com</a>:
+			<code>/.well-known/security.txt</code> and <code>/security.txt</code> redirect to the same path on the host above
+		</li>
+		<li>
+			<a href="https://decoy.securitytxttestcases.com/security.txt">decoy.securitytxttestcases.com</a>:
+			has a <code>security.txt</code> file at <code>/.well-known/security.txt</code>, but <code>/security.txt</code> redirects to an HTML page which says the file wasn't found and answers 200
+		</li>
+		<li>
+			<a href="https://relative-redirect.securitytxttestcases.com/security.txt">relative-redirect.securitytxttestcases.com</a>:
+			<code>/security.txt</code> redirects to <code>/.well-known/security.txt</code>, with just the path in the <code>Location</code> header
+		</li>
+		<li>
+			<a href="https://line-violations.securitytxttestcases.com/.well-known/security.txt">line-violations.securitytxttestcases.com</a>:
+			has a <code>security.txt</code> file with a wrong separator and no newline at the end
+		</li>
+		<li>
+			<a href="https://ipv6-only.securitytxttestcases.com/.well-known/security.txt">ipv6-only.securitytxttestcases.com</a>:
+			has a <code>security.txt</code> file, but the host has only an IPv6 address
+		</li>
+		<li>
+			<a href="https://xn--hkyrky-ptac70bc.securitytxttestcases.com/.well-known/security.txt">háčkyčárky.securitytxttestcases.com</a>:
+			has an internationalized name, and answers 404 to everything
+		</li>
+		<li>
+			<a href="https://large-file.securitytxttestcases.com/.well-known/security.txt">large-file.securitytxttestcases.com</a>:
+			has a <code>security.txt</code> file that's larger than 30 kB
+		</li>
+		<li>
+			<a href="https://stalled.securitytxttestcases.com/.well-known/security.txt">stalled.securitytxttestcases.com</a>:
+			sends the headers right away, but the body only after 8 seconds or more
+		</li>
+		<li>
+			<a href="https://slow.securitytxttestcases.com/.well-known/security.txt">slow.securitytxttestcases.com</a>:
+			sends the file slowly, it takes 5 to 7 seconds
+		</li>
 	</ul>
 </body>
 </html>
