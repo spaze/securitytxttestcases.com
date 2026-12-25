@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width">
+	<title>Test cases for spaze/security-txt</title>
+</head>
+<body>
+	<h1>Test cases for spaze/security-txt</h1>
+	<p>
+		Each of these hosts answers a request for its <code>security.txt</code> file in one particular way,
+		to test how <a href="https://github.com/spaze/security-txt">spaze/security-txt</a> handles it.
+	</p>
+	<ul>
+		<li>
+			<a href="https://html.securitytxttestcases.com/">html.securitytxttestcases.com</a>:
+			has no <code>security.txt</code> file, just an HTML page other hosts redirect to
+		</li>
+		<li>
+			<a href="https://redirects-to-html.securitytxttestcases.com/.well-known/security.txt">redirects-to-html.securitytxttestcases.com</a>:
+			both <code>/.well-known/security.txt</code> and <code>/security.txt</code> redirect to the HTML page above
+		</li>
+	</ul>
+</body>
+</html>
