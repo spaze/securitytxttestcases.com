@@ -14,6 +14,7 @@ Hosts with test cases for the [spaze/security-txt](https://github.com/spaze/secu
    ```
    Use a single label under `securitytxttestcases.com`, the wildcard certificate covers no more than that.
 2. Put its files in `site/something.securitytxttestcases.com/`, or add locations to the block, or both.
+   If the test case answers with a web page, the page needs a `<!-- test-case: something -->` comment in it, where `something` is the host's label, because the tests look for it. The visible text can change at any time, the comment can't.
 3. List the host in `site/securitytxttestcases.com/index.html`.
 4. Deploy, then test and reload nginx.
 
