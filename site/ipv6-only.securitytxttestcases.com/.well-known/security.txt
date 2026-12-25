@@ -1,0 +1,3 @@
+Contact: https://github.com/spaze/securitytxttestcases.com/issues
+Expires: 2099-12-31T23:59:59Z
+Canonical: https://ipv6-only.securitytxttestcases.com/.well-known/security.txt

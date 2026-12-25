@@ -18,6 +18,10 @@ Hosts with test cases for the [spaze/security-txt](https://github.com/spaze/secu
 3. List the host in `site/securitytxttestcases.com/index.html`.
 4. Deploy, then test and reload nginx.
 
-DNS and the certificate are wildcards and need no change.
+DNS and the certificate are wildcards and need no change. The exception is a test case that needs different DNS records, like `ipv6-only`: a name with a record of its own gets nothing from the wildcard, so with just an `AAAA` record it has no IPv4 address.
 
 Labels longer than 21 characters need `server_names_hash_bucket_size 128` in the `http` block. The setting is shared by all sites on the server and nginx allows it only once, so it belongs to the server's config, not to this repo.
+
+## Don't fix `line-violations`
+
+`site/line-violations.securitytxttestcases.com/.well-known/security.txt` has a semicolon in `Preferred-Languages`, and no newline at the end of the last line. Both are wrong on purpose, because the tests look for them. `.editorconfig` tells editors not to add the newline, but not every editor or tool reads it, so check the diff if you change the file: it has to end with `\ No newline at end of file`.
